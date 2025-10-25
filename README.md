@@ -161,9 +161,7 @@ MIT License
 
 ------------------------------------------------------------------------
 
-## 👨‍💻 Author
-
-**Bahre Hailemariam**\
-*Data Analyst \| BI Developer*\
-📧 your.email@example.com\
-🌐 your-portfolio-link.com
+## 👤 Author
+**Bahre Hailemariam**  
+_Data Analyst & BI Developer_  
+📩 [Email Adress](bahre.hail@gmail.com) | 🌐[Portfolio](https://bahre-hailemariam-data-analyst.crd.co/) | 💼[LinkedIn](https://www.linkedin.com/in/bahre-hailemariam/) | 📊[GitHub](https://github.com/BahreHailemariam)
